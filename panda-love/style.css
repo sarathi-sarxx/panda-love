@@ -1,0 +1,44 @@
+body {
+  background-color: #cce7ff; /* blue background */
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  color: #0a3d62;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 22px;
+  font-size: 16px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#yes-btn {
+  background-color: #1dd1a1;
+  color: white;
+}
+
+#no-btn {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.panda {
+  width: 160px;
+}
